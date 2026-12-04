@@ -4,9 +4,11 @@
   // Bộ điều khiển animation dùng chung cho Nhân vật, Quái, Boss, NPC
   // Đọc trực tiếp cell_w, cell_h, anchor_x, baseline_y, anims{row, frames} từ JSON
   class Animator {
-    constructor(meta, fpsMap) {
+    constructor(meta, fpsMap, scaleMap) {
       this.meta = meta || null;
       this.fpsMap = fpsMap || {};
+      // Tự cân bằng kích thước hoạt ảnh nhân vật (96x96) vì hàng idle trong spritesheet gốc to hơn walk
+      this.scaleMap = scaleMap || ((meta && meta.cell_w === 96) ? { idle: 0.84 } : {});
       this.current = 'idle';
       this.frame = 0;
       this.timer = 0;
@@ -64,7 +66,6 @@
     // Vẽ khung hiện tại canh đúng chân tại (x, y) theo anchor_x & baseline_y
     draw(ctx, img, x, y, scale = 1, flipX = false) {
       if (!img || !this.meta || !this.meta.anims) {
-        // Fallback hình khối màu nếu ảnh hoặc JSON chưa sẵn sàng
         ctx.fillStyle = '#4fd1c5';
         ctx.fillRect(Math.round(x - 16), Math.round(y - 36), 32, 36);
         return;
@@ -73,14 +74,15 @@
       const anim = this.meta.anims[this.current] || this.meta.anims.idle;
       if (!anim) return;
 
+      const animScale = scale * (this.scaleMap[this.current] || 1);
       const cw = this.meta.cell_w;
       const ch = this.meta.cell_h;
       const sx = (this.frame % anim.frames) * cw;
       const sy = anim.row * ch;
-      const dw = Math.round(cw * scale);
-      const dh = Math.round(ch * scale);
-      const ax = Math.round((this.meta.anchor_x || cw / 2) * scale);
-      const by = Math.round((this.meta.baseline_y || ch) * scale);
+      const dw = Math.round(cw * animScale);
+      const dh = Math.round(ch * animScale);
+      const ax = Math.round((this.meta.anchor_x || cw / 2) * animScale);
+      const by = Math.round((this.meta.baseline_y || ch) * animScale);
 
       ctx.save();
       ctx.imageSmoothingEnabled = false;
