@@ -4,10 +4,10 @@
   // Quản lý nhân vật người chơi: 9 cảnh giới, 9 bộ trang phục nam / 1 bộ nữ + aura, animation chuẩn JSON
   VPQC.Player = {
     name: 'Hàn Lập',
-    gender: 'male',       // 'male' | 'female'
+    gender: 'male',
     pathId: 'KIEM',
     roots: ['KIM'],
-    realmIdx: 0,          // 0..8 tương ứng 9 cảnh giới
+    realmIdx: 0,
     layer: 1,
     xp: 0,
     xpMax: 90,
@@ -42,7 +42,6 @@
       this.updateOutfit();
     },
 
-    // Tra bộ trang phục theo char_outfits.json dựa vào giới tính & cảnh giới (1..9)
     resolveCharId() {
       const out = VPQC.AssetLoader.outfitsManifest;
       if (this.gender === 'female') return out.female || 'char_female';
@@ -62,6 +61,8 @@
           idle: 7, walk_down: 10, walk_up: 10, walk_left: 10, walk_right: 10,
           running: 12, attack1: 15, attack2: 14, meditation: 6,
           hurt: 10, death: 8, revive: 8, flying_sword: 10
+        }, {
+          idle: 0.84 // Cân bằng kích thước đứng im cho đều với hoạt ảnh đi
         });
       } else {
         this.animator.setMeta(meta);
@@ -102,6 +103,7 @@
       if (this.dashCd > 0 || this.dashTime > 0) return;
       this.meditating = false;
       const ang = Math.hypot(mx, my) > 0.15 ? Math.atan2(my, mx) : this.aimAngle;
+      this.aimAngle = ang;
       this.dashCd = this.dashMaxCd;
       this.dashTime = 0.24;
       this.dashVx = Math.cos(ang) * this.spd * 2.8;
@@ -147,7 +149,7 @@
       const sx = Math.round(this.x - camX);
       const sy = Math.round(this.y - camY);
 
-      // Hào quang phía sau chân: phân biệt 5 hướng tu luyện & cảnh giới của Nữ Tu
+      // Hào quang phía sau chân
       const pathCol = VPQC.Config.PATHS[this.pathId].color;
       const realmCol = VPQC.Config.REALMS[this.realmIdx].aura;
       ctx.save();
@@ -165,8 +167,12 @@
       ctx.ellipse(sx, sy, 16, 6, 0, 0, Math.PI * 2);
       ctx.fill();
 
+      // Tự lật ngang khi lướt (flying_sword / running) sang bên phải
+      const cur = this.animator.current;
+      const flipX = (cur === 'flying_sword' || cur === 'running') && Math.cos(this.aimAngle) > 0;
+
       const img = VPQC.AssetLoader.getImage(`assets/characters/${this.charId}/${this.charId}_spritesheet.png`);
-      this.animator.draw(ctx, img, sx, sy, 1, false);
+      this.animator.draw(ctx, img, sx, sy, 1, flipX);
     }
   };
 })(window.VPQC);
