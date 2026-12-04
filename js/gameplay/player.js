@@ -168,7 +168,7 @@
       ctx.fill();
 
       // Tự lật ngang khi lướt (flying_sword / running) sang bên phải
-      const cur = this.animator.current;
+            const cur = this.animator.current;
       const flipX = (cur === 'flying_sword' || cur === 'running') && Math.cos(this.aimAngle) > 0;
 
       const img = VPQC.AssetLoader.getImage(`assets/characters/${this.charId}/${this.charId}_spritesheet.png`);
