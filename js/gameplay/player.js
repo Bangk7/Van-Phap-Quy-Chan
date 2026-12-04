@@ -169,7 +169,13 @@
 
       // Tự lật ngang khi lướt (flying_sword / running) sang bên phải
             const cur = this.animator.current;
-      const flipX = (cur === 'flying_sword' || cur === 'running') && Math.cos(this.aimAngle) > 0;
+      const cosA = Math.cos(this.aimAngle);
+      let flipX = false;
+      if (cur === 'flying_sword' || cur === 'running') {
+        flipX = cosA > 0; // Sprite gốc quay trái -> lật khi lướt sang phải
+      } else if (cur === 'attack1' || cur === 'attack2') {
+        flipX = cosA < 0; // Sprite gốc đánh phải -> lật khi đánh sang trái
+      }
 
       const img = VPQC.AssetLoader.getImage(`assets/characters/${this.charId}/${this.charId}_spritesheet.png`);
       this.animator.draw(ctx, img, sx, sy, 1, flipX);
