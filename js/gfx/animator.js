@@ -7,8 +7,12 @@
     constructor(meta, fpsMap, scaleMap) {
       this.meta = meta || null;
       this.fpsMap = fpsMap || {};
-      // Tự cân bằng kích thước hoạt ảnh nhân vật (96x96) vì hàng idle trong spritesheet gốc to hơn walk
-      this.scaleMap = scaleMap || ((meta && meta.cell_w === 96) ? { idle: 0.84 } : {});
+      // Tự cân bằng kích thước hoạt ảnh nhân vật (96x96) cho đều nhau
+      this.scaleMap = scaleMap || ((meta && meta.cell_w === 96) ? {
+        idle: 0.84,
+        walk_down: 0.88
+      } : {});
+
       this.current = 'idle';
       this.frame = 0;
       this.timer = 0;
