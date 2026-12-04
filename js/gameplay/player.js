@@ -61,8 +61,6 @@
           idle: 7, walk_down: 10, walk_up: 10, walk_left: 10, walk_right: 10,
           running: 12, attack1: 15, attack2: 14, meditation: 6,
           hurt: 10, death: 8, revive: 8, flying_sword: 10
-        }, {
-          idle: 0.84 // Cân bằng kích thước đứng im cho đều với hoạt ảnh đi
         });
       } else {
         this.animator.setMeta(meta);
