@@ -1,14 +1,16 @@
 (function (VPQC) {
   'use strict';
 
-  // Bản đồ mở 8 biome (dùng tileset assets/tiles/) + vùng khởi đầu vẽ cỏ bằng code + Thôn Làng & 12 NPC sprite thật
+  // Bản đồ mở 7 biome (đọc trực tiếp VPQC.TILE_ROLES) + vùng khởi đầu vẽ cỏ bằng code + Thôn Làng & 12 NPC
   VPQC.World = {
     seedStr: '',
     seedNum: 0,
     size: 140,
     chunkSize: 8,         // Mỗi chunk 8x8 ô (512x512px) cache vào offscreen canvas
     biomeGrid: null,      // Array<string> tên biome ('start', 'z2_swamp'...'z9_thunder')
-    liquidGrid: null,     // Uint8Array (1 = nước/dung nham chặn đường)
+    blendGrid: null,      // Array<string|null> biome lân cận cho dải chuyển tiếp 2-3 ô
+    liquidGrid: null,     // Uint8Array (0: đất, 1: nước/dung nham sâu, 2: viền/nước nông)
+    occupiedGrid: null,   // Uint8Array đánh dấu ô đã đặt decoBig để không đè nhau
     decoSmall: [],
     decoBig: [],
     buildings: [],
@@ -16,26 +18,33 @@
     npcs: [],
     chunkCache: new Map(),
     minimapCanvas: null,
-    bSprites: {},         // Cache sprite công trình thôn làng vẽ bằng code
+    bSprites: {},
 
-    BIOME_KEYS: ['z2_swamp', 'z3_desert', 'z4_cave', 'z5_snow', 'z6_volcano', 'z7_sky', 'z8_demon', 'z9_thunder'],
+    // Màu đại diện trên mini-map & fallback khi tile chưa kịp tải xong
+    BIOME_COLORS: {
+      start:      '#4f7a42',
+      z2_swamp:   '#2b5448',
+      z3_desert:  '#c49647',
+      z4_cave:    '#4c4366',
+      z5_snow:    '#a8cde0',
+      z6_volcano: '#592826',
+      z8_demon:   '#4a2342',
+      z9_thunder: '#453e63'
+    },
 
     initBuildingSprites() {
       if (this.bSprites.hall) return;
       const mk = (roofD, roofM, wall, trim) => {
         const c = document.createElement('canvas'); c.width = 48; c.height = 42;
         const ctx = c.getContext('2d');
-        // Mái ngói cong 2 tầng
         ctx.fillStyle = roofD; ctx.fillRect(3, 6, 42, 12); ctx.fillRect(8, 2, 32, 6);
         ctx.fillStyle = roofM; ctx.fillRect(5, 7, 38, 9); ctx.fillRect(10, 3, 28, 4);
         ctx.fillStyle = trim;  ctx.fillRect(2, 15, 44, 2); ctx.fillRect(19, 0, 10, 3);
-        // Tường, cột gỗ, cửa chính & đèn lồng
         ctx.fillStyle = wall;     ctx.fillRect(7, 17, 34, 20);
         ctx.fillStyle = '#4a3222'; ctx.fillRect(7, 17, 3, 20); ctx.fillRect(38, 17, 3, 20);
         ctx.fillStyle = '#2d1c12'; ctx.fillRect(19, 23, 10, 14);
         ctx.fillStyle = '#e53e3e'; ctx.fillRect(12, 21, 3, 5); ctx.fillRect(33, 21, 3, 5);
         ctx.fillStyle = '#f6e05e'; ctx.fillRect(12, 23, 3, 2); ctx.fillRect(33, 23, 3, 2);
-        // Bậc thềm đá
         ctx.fillStyle = '#a0aec0'; ctx.fillRect(14, 37, 20, 4);
         ctx.fillStyle = '#718096'; ctx.fillRect(14, 40, 20, 2);
         return c;
@@ -45,6 +54,63 @@
       this.bSprites.alchemy = mk('#1c4532', '#2f855a', '#f0fff4', '#68d391');
       this.bSprites.shop    = mk('#744210', '#b7791f', '#fffff0', '#f6e05e');
       this.bSprites.house   = mk('#4a5568', '#718096', '#e2e8f0', '#cbd5e0');
+    },
+
+    // Chọn ngẫu nhiên có trọng số w từ mảng tile [{f, w}, ...]
+    pickWeighted(list, hashVal) {
+      if (!list || !list.length) return null;
+      let total = 0;
+      for (let i = 0; i < list.length; i++) total += (list[i].w || 1);
+      let r = hashVal * total;
+      for (let i = 0; i < list.length; i++) {
+        r -= (list[i].w || 1);
+        if (r <= 0) return list[i];
+      }
+      return list[list.length - 1];
+    },
+
+    // Gom danh sách decoSmall (gồm cả slices từ sheets có role === 'decoSmall')
+    getSmallDecoPool(role) {
+      const pool = [];
+      if (role.decoSmall) {
+        for (const it of role.decoSmall) pool.push({ f: it.f, sx: 0, sy: 0, sw: 64, sh: 64, isSlice: false });
+      }
+      if (role.sheets) {
+        for (const sh of role.sheets) {
+          for (const sl of sh.slices) {
+            if ((sl.role || sh.role) === 'decoSmall') {
+              pool.push({ f: sh.f, sx: sl.sx, sy: sl.sy, sw: sl.sw, sh: sl.sh, isSlice: true });
+            }
+          }
+        }
+      }
+      return pool;
+    },
+
+    // Gom danh sách decoBig (gồm cả slices từ sheets có role === 'decoBig')
+    getBigDecoPool(role) {
+      const pool = [];
+      if (role.decoBig) {
+        for (const it of role.decoBig) {
+          pool.push({
+            f: it.f, uw: it.uw || 1, uh: it.uh || 1,
+            cropBottom: it.cropBottom || 0, isSlice: false
+          });
+        }
+      }
+      if (role.sheets) {
+        for (const sh of role.sheets) {
+          for (const sl of sh.slices) {
+            if ((sl.role || sh.role) === 'decoBig') {
+              pool.push({
+                f: sh.f, uw: Math.max(1, Math.round(sl.sw / 64)), uh: Math.max(1, Math.round(sl.sh / 64)),
+                sx: sl.sx, sy: sl.sy, sw: sl.sw, sh: sl.sh, cropBottom: 0, isSlice: true
+              });
+            }
+          }
+        }
+      }
+      return pool;
     },
 
     generate(seedStr) {
@@ -63,9 +129,11 @@
       const nLiq   = U.createNoise2D(this.seedNum + 8087);
 
       this.biomeGrid = new Array(N * N);
+      this.blendGrid = new Array(N * N);
       this.liquidGrid = new Uint8Array(N * N);
+      this.occupiedGrid = new Uint8Array(N * N);
 
-      // 1. Phân bố 8 biome tự nhiên quanh vùng khởi đầu
+      // 1. Phân bố 7 biome tự nhiên quanh vùng khởi đầu (không dùng z7_sky)
       for (let y = 0; y < N; y++) {
         for (let x = 0; x < N; x++) {
           const dist = Math.hypot(x - cx, y - cy);
@@ -74,46 +142,107 @@
             this.biomeGrid[idx] = 'start';
             continue;
           }
-          const e = nElev(x * 0.028, y * 0.028);
-          const m = nMoist(x * 0.028, y * 0.028);
-          const t = nTemp(x * 0.026, y * 0.026);
+          const e = nElev(x * 0.026, y * 0.026);
+          const m = nMoist(x * 0.026, y * 0.026);
+          const t = nTemp(x * 0.025, y * 0.025);
           let b = 'z2_swamp';
-          if (e > 0.72) b = t > 0.5 ? 'z7_sky' : 'z9_thunder';
+          if (e > 0.70) b = 'z9_thunder';
           else if (t < 0.34) b = 'z5_snow';
-          else if (t > 0.68) b = m < 0.48 ? 'z6_volcano' : 'z3_desert';
-          else if (m > 0.62) b = 'z2_swamp';
-          else if (e < 0.36) b = m < 0.45 ? 'z8_demon' : 'z4_cave';
-          else b = m < 0.5 ? 'z3_desert' : 'z4_cave';
+          else if (t > 0.67) b = m < 0.48 ? 'z6_volcano' : 'z3_desert';
+          else if (m > 0.60) b = 'z2_swamp';
+          else if (e < 0.37) b = m < 0.46 ? 'z8_demon' : 'z4_cave';
+          else b = m < 0.50 ? 'z3_desert' : 'z4_cave';
 
           this.biomeGrid[idx] = b;
-          if (nLiq(x * 0.045, y * 0.045) < 0.24) this.liquidGrid[idx] = 1;
+
+          // Tạo hồ nước / dung nham liền khối bằng noise
+          const lv = nLiq(x * 0.042, y * 0.042);
+          if (b !== 'z3_desert' && lv < 0.23) this.liquidGrid[idx] = 1;
         }
       }
 
-      // 2. Đặt deco nhỏ & deco lớn (tôn trọng units_w, units_h)
-      const ts = VPQC.Config.TILE_SIZE;
-      for (let y = 4; y < N - 4; y++) {
-        for (let x = 4; x < N - 4; x++) {
+      // 2. Tạo dải chuyển tiếp 2-3 ô giữa 2 biome khác nhau & đánh dấu viền hồ (liquidGrid = 2)
+      for (let y = 2; y < N - 2; y++) {
+        for (let x = 2; x < N - 2; x++) {
           const idx = y * N + x;
           const b = this.biomeGrid[idx];
-          if (b === 'start' || this.liquidGrid[idx]) continue;
-          const role = VPQC.TileRoles[b];
-          if (!role) continue;
-          const r = U.hash2D(x, y, this.seedNum + 77);
-          if (r < 0.012 && role.deco_big.length) {
-            const pick = role.deco_big[Math.floor(U.hash2D(x, y, this.seedNum + 88) * role.deco_big.length)];
-            this.decoBig.push({
-              biome: b, file: pick.file, x: x * ts, y: y * ts,
-              w: pick.units_w * ts, h: pick.units_h * ts, solid: pick.solid
-            });
-          } else if (r < 0.055 && role.deco_small.length) {
-            const file = role.deco_small[Math.floor(U.hash2D(x, y, this.seedNum + 99) * role.deco_small.length)];
-            this.decoSmall.push({ biome: b, file, x: x * ts, y: y * ts });
+
+          // Nếu là nước sâu nhưng chạm đất liền ở 4 hướng -> chuyển thành viền bờ (2)
+          if (this.liquidGrid[idx] === 1) {
+            const touchLand = !this.liquidGrid[(y - 1) * N + x] || !this.liquidGrid[(y + 1) * N + x] ||
+                              !this.liquidGrid[y * N + (x - 1)] || !this.liquidGrid[y * N + (x + 1)];
+            if (touchLand) this.liquidGrid[idx] = 2;
+            continue;
+          }
+
+          if (b === 'start') continue;
+          // Dải chuyển tiếp 2-3 ô giữa 2 biome
+          let neighbor = null;
+          for (let dy = -2; dy <= 2 && !neighbor; dy++) {
+            for (let dx = -2; dx <= 2; dx++) {
+              const nb = this.biomeGrid[(y + dy) * N + (x + dx)];
+              if (nb && nb !== b && nb !== 'start') { neighbor = nb; break; }
+            }
+          }
+          if (neighbor && U.hash2D(x, y, this.seedNum + 313) < 0.35) {
+            this.blendGrid[idx] = neighbor;
           }
         }
       }
 
-      // 3. Xây Thôn Làng vùng an toàn + 12 NPC sprite thật
+      // 3. Đặt decoBig (rất thưa, đặt trọn cụm uw x uh, không đè lên nước hay biên biome)
+      const ts = VPQC.Config.TILE_SIZE;
+      const roles = VPQC.TILE_ROLES || {};
+      for (let y = 4; y < N - 6; y++) {
+        for (let x = 4; x < N - 6; x++) {
+          const idx = y * N + x;
+          const b = this.biomeGrid[idx];
+          if (b === 'start' || this.liquidGrid[idx] || this.occupiedGrid[idx]) continue;
+          const role = roles[b];
+          if (!role) continue;
+
+          const r = U.hash2D(x, y, this.seedNum + 77);
+          const bigPool = this.getBigDecoPool(role);
+          if (r < 0.008 && bigPool.length) {
+            const pick = bigPool[Math.floor(U.hash2D(x, y, this.seedNum + 88) * bigPool.length)];
+            // Kiểm tra toàn bộ cụm uw x uh đều là đất trống cùng biome
+            let canPlace = true;
+            for (let dy = 0; dy < pick.uh && canPlace; dy++) {
+              for (let dx = 0; dx < pick.uw; dx++) {
+                const ti = (y + dy) * N + (x + dx);
+                if (this.biomeGrid[ti] !== b || this.liquidGrid[ti] || this.occupiedGrid[ti]) {
+                  canPlace = false; break;
+                }
+              }
+            }
+            if (canPlace) {
+              for (let dy = 0; dy < pick.uh; dy++) {
+                for (let dx = 0; dx < pick.uw; dx++) this.occupiedGrid[(y + dy) * N + (x + dx)] = 1;
+              }
+              this.decoBig.push({
+                biome: b, f: pick.f, x: x * ts, y: y * ts,
+                w: pick.uw * ts, h: pick.uh * ts,
+                uw: pick.uw, uh: pick.uh,
+                cropBottom: pick.cropBottom || 0,
+                isSlice: pick.isSlice, sx: pick.sx || 0, sy: pick.sy || 0, sw: pick.sw || 0, sh: pick.sh || 0
+              });
+              continue;
+            }
+          }
+
+          // 4. Đặt decoSmall thưa (5-7%), không đè lên nước hay decoBig
+          const smallPool = this.getSmallDecoPool(role);
+          if (r >= 0.008 && r < 0.068 && smallPool.length) {
+            const pick = smallPool[Math.floor(U.hash2D(x, y, this.seedNum + 99) * smallPool.length)];
+            this.decoSmall.push({
+              biome: b, f: pick.f, x: x * ts, y: y * ts,
+              isSlice: pick.isSlice, sx: pick.sx, sy: pick.sy, sw: pick.sw, sh: pick.sh
+            });
+          }
+        }
+      }
+
+      // 5. Xây Thôn Làng vùng an toàn + 12 NPC sprite thật
       this.buildVillage(cx, cy);
       this.buildMinimap();
       this.ensureNearbyBiomes(cx * ts, cy * ts);
@@ -134,7 +263,6 @@
       addBld('house',  -9,   0, 'Nhà Dân');
       addBld('house',   9,   0, 'Nhà Dân');
 
-      // 12 NPC đọc từ npcs_manifest.json
       const defs = [
         { id: 'npc_truong_thon', ox: 0,   oy: -3.5, role: 'hall',     quote: 'Chào mừng đệ tử tới Thanh Vân Thôn! Kết giới làng bảo hộ ngươi khỏi yêu thú.' },
         { id: 'npc_tho_ren',     ox: -6,  oy: -1.5, role: 'forge',    quote: 'Mang Khoáng Thạch và Yêu Đan tới đây, ta rèn pháp bảo cho ngươi!' },
@@ -167,7 +295,6 @@
       }
     },
 
-    // Nạp lười tileset của biome hiện tại & kế cận, giải phóng biome xa
     ensureNearbyBiomes(wx, wy) {
       const ts = VPQC.Config.TILE_SIZE;
       const tx = Math.floor(wx / ts), ty = Math.floor(wy / ts);
@@ -204,7 +331,7 @@
 
     getBiomeName(key) {
       if (key === 'start') return 'Thanh Vân Thôn';
-      return (VPQC.TileRoles[key] && VPQC.TileRoles[key].name) ? VPQC.TileRoles[key].name : key;
+      return (VPQC.TILE_ROLES && VPQC.TILE_ROLES[key]) ? VPQC.TILE_ROLES[key].name : key;
     },
 
     isSafeZone(wx, wy) {
@@ -216,13 +343,11 @@
       const ts = VPQC.Config.TILE_SIZE;
       const tx = VPQC.Utils.clamp(Math.floor(wx / ts), 0, this.size - 1);
       const ty = VPQC.Utils.clamp(Math.floor(wy / ts), 0, this.size - 1);
-      if (this.liquidGrid[ty * this.size + tx]) return true;
+      if (this.liquidGrid[ty * this.size + tx] === 1) return true;
       for (const b of this.buildings) {
         if (Math.abs(wx - b.x) < b.w * 0.42 && Math.abs(wy - (b.y - 6)) < b.h * 0.32) return true;
       }
       for (const d of this.decoBig) {
-        if (!d.solid) continue;
-        // Va chạm chỉ ở phần chân vật thể lớn
         if (wx > d.x + 12 && wx < d.x + d.w - 12 && wy > d.y + d.h - 36 && wy < d.y + d.h - 4) return true;
       }
       return false;
@@ -259,7 +384,35 @@
       }
     },
 
-    // Cache từng chunk 8x8 ô vào offscreen canvas để đạt 60 FPS
+    // Chọn đúng tile nền / nước / viền cho từng ô (tx, ty) chỉ từ các nhóm hợp lệ
+    pickCellFile(biomeKey, liqState, tx, ty) {
+      const role = VPQC.TILE_ROLES && VPQC.TILE_ROLES[biomeKey];
+      if (!role) return null;
+      const h = VPQC.Utils.hash2D(tx, ty, this.seedNum + 13);
+
+      if (liqState === 1) {
+        // Nước / dung nham sâu (chỉ lấy ô 1x1)
+        const pool = (role.lava || role.liquidDeep || []).filter(it => !it.uw && !it.uh);
+        const pick = this.pickWeighted(pool, h);
+        return pick ? pick.f : null;
+      }
+      if (liqState === 2) {
+        // Viền bờ / nước nông
+        const pool = role.liquidShallow || role.pitRim || role.edge || role.shore || role.ground;
+        const pick = this.pickWeighted(pool, h);
+        return pick ? pick.f : null;
+      }
+
+      // Đất liền: 82% ưu tiên ground[] có trọng số w, 18% mảng nền phụ (groundDark/groundAlt/groundMoss)
+      const alt = role.groundDark || role.groundAlt || role.groundMoss || role.groundPale;
+      if (alt && alt.length && VPQC.Utils.hash2D(tx, ty, this.seedNum + 53) > 0.82) {
+        const pick = this.pickWeighted(alt, h);
+        return pick ? pick.f : null;
+      }
+      const pick = this.pickWeighted(role.ground, h);
+      return pick ? pick.f : null;
+    },
+
     getChunkCanvas(cx, cy) {
       const key = `${cx}_${cy}`;
       if (this.chunkCache.has(key)) return this.chunkCache.get(key);
@@ -270,19 +423,18 @@
       const ctx = c.getContext('2d');
       ctx.imageSmoothingEnabled = false;
 
-      const startX = cx * cs, startY = cy * cs;
-      const half = this.size / 2;
+      const startX = cx * cs, startY = cy * cs, half = this.size / 2;
+      const baseDir = VPQC.TILE_DIR || 'assets/tiles/';
 
       for (let ly = 0; ly < cs; ly++) {
         for (let lx = 0; lx < cs; lx++) {
           const tx = startX + lx, ty = startY + ly;
           if (tx < 0 || ty < 0 || tx >= this.size || ty >= this.size) continue;
           const idx = ty * this.size + tx;
-          const b = this.biomeGrid[idx];
+          const drawBiome = this.blendGrid[idx] || this.biomeGrid[idx];
           const px = lx * ts, py = ly * ts;
 
-          if (b === 'start') {
-            // Vùng khởi đầu (làng & đồng cỏ quanh làng) vẽ bằng code
+          if (drawBiome === 'start') {
             const isRoad = Math.abs(tx - half) <= 1 || Math.abs(ty - half) <= 1;
             const isPlaza = Math.abs(tx - half) <= 3 && Math.abs(ty - half) <= 3;
             ctx.fillStyle = (isRoad || isPlaza) ? '#8d7f68' : ((tx + ty) % 2 === 0 ? '#3a6134' : '#355930');
@@ -292,13 +444,11 @@
               ctx.strokeRect(px + 1, py + 1, ts - 2, ts - 2);
             }
           } else {
-            const role = VPQC.TileRoles[b];
-            const list = this.liquidGrid[idx] ? role.liquid : role.ground;
-            const h = VPQC.Utils.hash2D(tx, ty, this.seedNum + 13);
-            const file = list[Math.floor(h * list.length)];
-            const img = VPQC.AssetLoader.getImage(`assets/tiles/${b}/${file}`);
+            const liq = this.blendGrid[idx] ? 0 : this.liquidGrid[idx];
+            const file = this.pickCellFile(drawBiome, liq, tx, ty);
+            const img = file ? VPQC.AssetLoader.getImage(`${baseDir}${drawBiome}/${file}`) : null;
             if (img) ctx.drawImage(img, px, py, ts, ts);
-            else { ctx.fillStyle = role.color; ctx.fillRect(px, py, ts, ts); }
+            else { ctx.fillStyle = this.BIOME_COLORS[drawBiome] || '#333'; ctx.fillRect(px, py, ts, ts); }
           }
         }
       }
@@ -314,8 +464,8 @@
       const ctx = c.getContext('2d');
       for (let y = 0; y < N; y++) {
         for (let x = 0; x < N; x++) {
-          const b = this.biomeGrid[y * N + x];
-          ctx.fillStyle = b === 'start' ? '#4f7a42' : (VPQC.TileRoles[b] ? VPQC.TileRoles[b].color : '#333');
+          const idx = y * N + x, b = this.biomeGrid[idx];
+          ctx.fillStyle = this.liquidGrid[idx] === 1 ? '#1e4e68' : (this.BIOME_COLORS[b] || '#333');
           ctx.fillRect(x, y, 1, 1);
         }
       }
@@ -337,12 +487,14 @@
         }
       }
 
-      // Deco nhỏ trên mặt đất
-      const ts = VPQC.Config.TILE_SIZE;
+      // Deco nhỏ (hỗ trợ cả ô đơn 64x64 và slice cắt từ sheets)
+      const ts = VPQC.Config.TILE_SIZE, baseDir = VPQC.TILE_DIR || 'assets/tiles/';
       for (const d of this.decoSmall) {
         if (d.x < camX - ts || d.x > camX + viewW + ts || d.y < camY - ts || d.y > camY + viewH + ts) continue;
-        const img = VPQC.AssetLoader.getImage(`assets/tiles/${d.biome}/${d.file}`);
-        if (img) ctx.drawImage(img, Math.round(d.x - camX), Math.round(d.y - camY), ts, ts);
+        const img = VPQC.AssetLoader.getImage(`${baseDir}${d.biome}/${d.f}`);
+        if (!img) continue;
+        if (d.isSlice) ctx.drawImage(img, d.sx, d.sy, d.sw, d.sh, Math.round(d.x - camX), Math.round(d.y - camY), ts, ts);
+        else ctx.drawImage(img, Math.round(d.x - camX), Math.round(d.y - camY), ts, ts);
       }
 
       // Kết giới bảo vệ nhẹ ở rìa Thôn Làng
@@ -374,6 +526,7 @@
       list.push({ kind: 'player', y: VPQC.Player.y, obj: VPQC.Player });
       list.sort((a, b) => a.y - b.y);
 
+      const baseDir = VPQC.TILE_DIR || 'assets/tiles/';
       for (const it of list) {
         if (it.kind === 'bld') {
           const b = it.obj, spr = this.bSprites[b.type];
@@ -384,8 +537,18 @@
           ctx.fillStyle = '#000'; ctx.fillText(b.label, Math.round(b.x - camX) + 1, Math.round(b.y - camY - b.h / 2) - 4);
           ctx.fillStyle = '#f6d89c'; ctx.fillText(b.label, Math.round(b.x - camX), Math.round(b.y - camY - b.h / 2) - 5);
         } else if (it.kind === 'deco') {
-          const d = it.obj, img = VPQC.AssetLoader.getImage(`assets/tiles/${d.biome}/${d.file}`);
-          if (img) ctx.drawImage(img, Math.round(d.x - camX), Math.round(d.y - camY), d.w, d.h);
+          const d = it.obj, img = VPQC.AssetLoader.getImage(`${baseDir}${d.biome}/${d.f}`);
+          if (!img) continue;
+          const dx = Math.round(d.x - camX), dy = Math.round(d.y - camY);
+          if (d.isSlice) {
+            ctx.drawImage(img, d.sx, d.sy, d.sw, d.sh, dx, dy, d.w, d.h);
+          } else if (d.cropBottom > 0) {
+            // Cắt bỏ phần chữ chú thích dính ở đáy ảnh
+            const sh = Math.max(1, img.height - d.cropBottom);
+            ctx.drawImage(img, 0, 0, img.width, sh, dx, dy, d.w, d.h);
+          } else {
+            ctx.drawImage(img, dx, dy, d.w, d.h);
+          }
         } else if (it.kind === 'npc') {
           const n = it.obj, img = VPQC.AssetLoader.getImage(`assets/npcs/${n.id}/${n.id}_spritesheet.png`);
           ctx.fillStyle = 'rgba(0,0,0,0.32)';
