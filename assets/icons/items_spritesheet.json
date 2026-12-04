@@ -1,0 +1,1597 @@
+{
+ "cell": 48,
+ "cols": 9,
+ "rows": 26,
+ "count": 227,
+ "icons": {
+  "weapon_t1_r1": {
+   "index": 0,
+   "col": 0,
+   "row": 0,
+   "x": 0,
+   "y": 0
+  },
+  "weapon_t1_r2": {
+   "index": 1,
+   "col": 1,
+   "row": 0,
+   "x": 48,
+   "y": 0
+  },
+  "weapon_t1_r3": {
+   "index": 2,
+   "col": 2,
+   "row": 0,
+   "x": 96,
+   "y": 0
+  },
+  "weapon_t1_r4": {
+   "index": 3,
+   "col": 3,
+   "row": 0,
+   "x": 144,
+   "y": 0
+  },
+  "armor_t1_r1": {
+   "index": 4,
+   "col": 4,
+   "row": 0,
+   "x": 192,
+   "y": 0
+  },
+  "armor_t1_r2": {
+   "index": 5,
+   "col": 5,
+   "row": 0,
+   "x": 240,
+   "y": 0
+  },
+  "armor_t1_r3": {
+   "index": 6,
+   "col": 6,
+   "row": 0,
+   "x": 288,
+   "y": 0
+  },
+  "armor_t1_r4": {
+   "index": 7,
+   "col": 7,
+   "row": 0,
+   "x": 336,
+   "y": 0
+  },
+  "hat_t1_r1": {
+   "index": 8,
+   "col": 8,
+   "row": 0,
+   "x": 384,
+   "y": 0
+  },
+  "hat_t1_r2": {
+   "index": 9,
+   "col": 0,
+   "row": 1,
+   "x": 0,
+   "y": 48
+  },
+  "hat_t1_r3": {
+   "index": 10,
+   "col": 1,
+   "row": 1,
+   "x": 48,
+   "y": 48
+  },
+  "hat_t1_r4": {
+   "index": 11,
+   "col": 2,
+   "row": 1,
+   "x": 96,
+   "y": 48
+  },
+  "boots_t1_r1": {
+   "index": 12,
+   "col": 3,
+   "row": 1,
+   "x": 144,
+   "y": 48
+  },
+  "boots_t1_r2": {
+   "index": 13,
+   "col": 4,
+   "row": 1,
+   "x": 192,
+   "y": 48
+  },
+  "boots_t1_r3": {
+   "index": 14,
+   "col": 5,
+   "row": 1,
+   "x": 240,
+   "y": 48
+  },
+  "boots_t1_r4": {
+   "index": 15,
+   "col": 6,
+   "row": 1,
+   "x": 288,
+   "y": 48
+  },
+  "ring_t1_r1": {
+   "index": 16,
+   "col": 7,
+   "row": 1,
+   "x": 336,
+   "y": 48
+  },
+  "ring_t1_r2": {
+   "index": 17,
+   "col": 8,
+   "row": 1,
+   "x": 384,
+   "y": 48
+  },
+  "ring_t1_r3": {
+   "index": 18,
+   "col": 0,
+   "row": 2,
+   "x": 0,
+   "y": 96
+  },
+  "ring_t1_r4": {
+   "index": 19,
+   "col": 1,
+   "row": 2,
+   "x": 48,
+   "y": 96
+  },
+  "pill_hoi_khi_t1": {
+   "index": 20,
+   "col": 2,
+   "row": 2,
+   "x": 96,
+   "y": 96
+  },
+  "pill_hoi_linh_t1": {
+   "index": 21,
+   "col": 3,
+   "row": 2,
+   "x": 144,
+   "y": 96
+  },
+  "pill_tu_khi_t1": {
+   "index": 22,
+   "col": 4,
+   "row": 2,
+   "x": 192,
+   "y": 96
+  },
+  "khoang_t1": {
+   "index": 23,
+   "col": 5,
+   "row": 2,
+   "x": 240,
+   "y": 96
+  },
+  "linh_thao_t1": {
+   "index": 24,
+   "col": 6,
+   "row": 2,
+   "x": 288,
+   "y": 96
+  },
+  "weapon_t2_r1": {
+   "index": 25,
+   "col": 7,
+   "row": 2,
+   "x": 336,
+   "y": 96
+  },
+  "weapon_t2_r2": {
+   "index": 26,
+   "col": 8,
+   "row": 2,
+   "x": 384,
+   "y": 96
+  },
+  "weapon_t2_r3": {
+   "index": 27,
+   "col": 0,
+   "row": 3,
+   "x": 0,
+   "y": 144
+  },
+  "weapon_t2_r4": {
+   "index": 28,
+   "col": 1,
+   "row": 3,
+   "x": 48,
+   "y": 144
+  },
+  "armor_t2_r1": {
+   "index": 29,
+   "col": 2,
+   "row": 3,
+   "x": 96,
+   "y": 144
+  },
+  "armor_t2_r2": {
+   "index": 30,
+   "col": 3,
+   "row": 3,
+   "x": 144,
+   "y": 144
+  },
+  "armor_t2_r3": {
+   "index": 31,
+   "col": 4,
+   "row": 3,
+   "x": 192,
+   "y": 144
+  },
+  "armor_t2_r4": {
+   "index": 32,
+   "col": 5,
+   "row": 3,
+   "x": 240,
+   "y": 144
+  },
+  "hat_t2_r1": {
+   "index": 33,
+   "col": 6,
+   "row": 3,
+   "x": 288,
+   "y": 144
+  },
+  "hat_t2_r2": {
+   "index": 34,
+   "col": 7,
+   "row": 3,
+   "x": 336,
+   "y": 144
+  },
+  "hat_t2_r3": {
+   "index": 35,
+   "col": 8,
+   "row": 3,
+   "x": 384,
+   "y": 144
+  },
+  "hat_t2_r4": {
+   "index": 36,
+   "col": 0,
+   "row": 4,
+   "x": 0,
+   "y": 192
+  },
+  "boots_t2_r1": {
+   "index": 37,
+   "col": 1,
+   "row": 4,
+   "x": 48,
+   "y": 192
+  },
+  "boots_t2_r2": {
+   "index": 38,
+   "col": 2,
+   "row": 4,
+   "x": 96,
+   "y": 192
+  },
+  "boots_t2_r3": {
+   "index": 39,
+   "col": 3,
+   "row": 4,
+   "x": 144,
+   "y": 192
+  },
+  "boots_t2_r4": {
+   "index": 40,
+   "col": 4,
+   "row": 4,
+   "x": 192,
+   "y": 192
+  },
+  "ring_t2_r1": {
+   "index": 41,
+   "col": 5,
+   "row": 4,
+   "x": 240,
+   "y": 192
+  },
+  "ring_t2_r2": {
+   "index": 42,
+   "col": 6,
+   "row": 4,
+   "x": 288,
+   "y": 192
+  },
+  "ring_t2_r3": {
+   "index": 43,
+   "col": 7,
+   "row": 4,
+   "x": 336,
+   "y": 192
+  },
+  "ring_t2_r4": {
+   "index": 44,
+   "col": 8,
+   "row": 4,
+   "x": 384,
+   "y": 192
+  },
+  "pill_hoi_khi_t2": {
+   "index": 45,
+   "col": 0,
+   "row": 5,
+   "x": 0,
+   "y": 240
+  },
+  "pill_hoi_linh_t2": {
+   "index": 46,
+   "col": 1,
+   "row": 5,
+   "x": 48,
+   "y": 240
+  },
+  "pill_tu_khi_t2": {
+   "index": 47,
+   "col": 2,
+   "row": 5,
+   "x": 96,
+   "y": 240
+  },
+  "khoang_t2": {
+   "index": 48,
+   "col": 3,
+   "row": 5,
+   "x": 144,
+   "y": 240
+  },
+  "linh_thao_t2": {
+   "index": 49,
+   "col": 4,
+   "row": 5,
+   "x": 192,
+   "y": 240
+  },
+  "weapon_t3_r1": {
+   "index": 50,
+   "col": 5,
+   "row": 5,
+   "x": 240,
+   "y": 240
+  },
+  "weapon_t3_r2": {
+   "index": 51,
+   "col": 6,
+   "row": 5,
+   "x": 288,
+   "y": 240
+  },
+  "weapon_t3_r3": {
+   "index": 52,
+   "col": 7,
+   "row": 5,
+   "x": 336,
+   "y": 240
+  },
+  "weapon_t3_r4": {
+   "index": 53,
+   "col": 8,
+   "row": 5,
+   "x": 384,
+   "y": 240
+  },
+  "armor_t3_r1": {
+   "index": 54,
+   "col": 0,
+   "row": 6,
+   "x": 0,
+   "y": 288
+  },
+  "armor_t3_r2": {
+   "index": 55,
+   "col": 1,
+   "row": 6,
+   "x": 48,
+   "y": 288
+  },
+  "armor_t3_r3": {
+   "index": 56,
+   "col": 2,
+   "row": 6,
+   "x": 96,
+   "y": 288
+  },
+  "armor_t3_r4": {
+   "index": 57,
+   "col": 3,
+   "row": 6,
+   "x": 144,
+   "y": 288
+  },
+  "hat_t3_r1": {
+   "index": 58,
+   "col": 4,
+   "row": 6,
+   "x": 192,
+   "y": 288
+  },
+  "hat_t3_r2": {
+   "index": 59,
+   "col": 5,
+   "row": 6,
+   "x": 240,
+   "y": 288
+  },
+  "hat_t3_r3": {
+   "index": 60,
+   "col": 6,
+   "row": 6,
+   "x": 288,
+   "y": 288
+  },
+  "hat_t3_r4": {
+   "index": 61,
+   "col": 7,
+   "row": 6,
+   "x": 336,
+   "y": 288
+  },
+  "boots_t3_r1": {
+   "index": 62,
+   "col": 8,
+   "row": 6,
+   "x": 384,
+   "y": 288
+  },
+  "boots_t3_r2": {
+   "index": 63,
+   "col": 0,
+   "row": 7,
+   "x": 0,
+   "y": 336
+  },
+  "boots_t3_r3": {
+   "index": 64,
+   "col": 1,
+   "row": 7,
+   "x": 48,
+   "y": 336
+  },
+  "boots_t3_r4": {
+   "index": 65,
+   "col": 2,
+   "row": 7,
+   "x": 96,
+   "y": 336
+  },
+  "ring_t3_r1": {
+   "index": 66,
+   "col": 3,
+   "row": 7,
+   "x": 144,
+   "y": 336
+  },
+  "ring_t3_r2": {
+   "index": 67,
+   "col": 4,
+   "row": 7,
+   "x": 192,
+   "y": 336
+  },
+  "ring_t3_r3": {
+   "index": 68,
+   "col": 5,
+   "row": 7,
+   "x": 240,
+   "y": 336
+  },
+  "ring_t3_r4": {
+   "index": 69,
+   "col": 6,
+   "row": 7,
+   "x": 288,
+   "y": 336
+  },
+  "pill_hoi_khi_t3": {
+   "index": 70,
+   "col": 7,
+   "row": 7,
+   "x": 336,
+   "y": 336
+  },
+  "pill_hoi_linh_t3": {
+   "index": 71,
+   "col": 8,
+   "row": 7,
+   "x": 384,
+   "y": 336
+  },
+  "pill_tu_khi_t3": {
+   "index": 72,
+   "col": 0,
+   "row": 8,
+   "x": 0,
+   "y": 384
+  },
+  "khoang_t3": {
+   "index": 73,
+   "col": 1,
+   "row": 8,
+   "x": 48,
+   "y": 384
+  },
+  "linh_thao_t3": {
+   "index": 74,
+   "col": 2,
+   "row": 8,
+   "x": 96,
+   "y": 384
+  },
+  "weapon_t4_r1": {
+   "index": 75,
+   "col": 3,
+   "row": 8,
+   "x": 144,
+   "y": 384
+  },
+  "weapon_t4_r2": {
+   "index": 76,
+   "col": 4,
+   "row": 8,
+   "x": 192,
+   "y": 384
+  },
+  "weapon_t4_r3": {
+   "index": 77,
+   "col": 5,
+   "row": 8,
+   "x": 240,
+   "y": 384
+  },
+  "weapon_t4_r4": {
+   "index": 78,
+   "col": 6,
+   "row": 8,
+   "x": 288,
+   "y": 384
+  },
+  "armor_t4_r1": {
+   "index": 79,
+   "col": 7,
+   "row": 8,
+   "x": 336,
+   "y": 384
+  },
+  "armor_t4_r2": {
+   "index": 80,
+   "col": 8,
+   "row": 8,
+   "x": 384,
+   "y": 384
+  },
+  "armor_t4_r3": {
+   "index": 81,
+   "col": 0,
+   "row": 9,
+   "x": 0,
+   "y": 432
+  },
+  "armor_t4_r4": {
+   "index": 82,
+   "col": 1,
+   "row": 9,
+   "x": 48,
+   "y": 432
+  },
+  "hat_t4_r1": {
+   "index": 83,
+   "col": 2,
+   "row": 9,
+   "x": 96,
+   "y": 432
+  },
+  "hat_t4_r2": {
+   "index": 84,
+   "col": 3,
+   "row": 9,
+   "x": 144,
+   "y": 432
+  },
+  "hat_t4_r3": {
+   "index": 85,
+   "col": 4,
+   "row": 9,
+   "x": 192,
+   "y": 432
+  },
+  "hat_t4_r4": {
+   "index": 86,
+   "col": 5,
+   "row": 9,
+   "x": 240,
+   "y": 432
+  },
+  "boots_t4_r1": {
+   "index": 87,
+   "col": 6,
+   "row": 9,
+   "x": 288,
+   "y": 432
+  },
+  "boots_t4_r2": {
+   "index": 88,
+   "col": 7,
+   "row": 9,
+   "x": 336,
+   "y": 432
+  },
+  "boots_t4_r3": {
+   "index": 89,
+   "col": 8,
+   "row": 9,
+   "x": 384,
+   "y": 432
+  },
+  "boots_t4_r4": {
+   "index": 90,
+   "col": 0,
+   "row": 10,
+   "x": 0,
+   "y": 480
+  },
+  "ring_t4_r1": {
+   "index": 91,
+   "col": 1,
+   "row": 10,
+   "x": 48,
+   "y": 480
+  },
+  "ring_t4_r2": {
+   "index": 92,
+   "col": 2,
+   "row": 10,
+   "x": 96,
+   "y": 480
+  },
+  "ring_t4_r3": {
+   "index": 93,
+   "col": 3,
+   "row": 10,
+   "x": 144,
+   "y": 480
+  },
+  "ring_t4_r4": {
+   "index": 94,
+   "col": 4,
+   "row": 10,
+   "x": 192,
+   "y": 480
+  },
+  "pill_hoi_khi_t4": {
+   "index": 95,
+   "col": 5,
+   "row": 10,
+   "x": 240,
+   "y": 480
+  },
+  "pill_hoi_linh_t4": {
+   "index": 96,
+   "col": 6,
+   "row": 10,
+   "x": 288,
+   "y": 480
+  },
+  "pill_tu_khi_t4": {
+   "index": 97,
+   "col": 7,
+   "row": 10,
+   "x": 336,
+   "y": 480
+  },
+  "khoang_t4": {
+   "index": 98,
+   "col": 8,
+   "row": 10,
+   "x": 384,
+   "y": 480
+  },
+  "linh_thao_t4": {
+   "index": 99,
+   "col": 0,
+   "row": 11,
+   "x": 0,
+   "y": 528
+  },
+  "weapon_t5_r1": {
+   "index": 100,
+   "col": 1,
+   "row": 11,
+   "x": 48,
+   "y": 528
+  },
+  "weapon_t5_r2": {
+   "index": 101,
+   "col": 2,
+   "row": 11,
+   "x": 96,
+   "y": 528
+  },
+  "weapon_t5_r3": {
+   "index": 102,
+   "col": 3,
+   "row": 11,
+   "x": 144,
+   "y": 528
+  },
+  "weapon_t5_r4": {
+   "index": 103,
+   "col": 4,
+   "row": 11,
+   "x": 192,
+   "y": 528
+  },
+  "armor_t5_r1": {
+   "index": 104,
+   "col": 5,
+   "row": 11,
+   "x": 240,
+   "y": 528
+  },
+  "armor_t5_r2": {
+   "index": 105,
+   "col": 6,
+   "row": 11,
+   "x": 288,
+   "y": 528
+  },
+  "armor_t5_r3": {
+   "index": 106,
+   "col": 7,
+   "row": 11,
+   "x": 336,
+   "y": 528
+  },
+  "armor_t5_r4": {
+   "index": 107,
+   "col": 8,
+   "row": 11,
+   "x": 384,
+   "y": 528
+  },
+  "hat_t5_r1": {
+   "index": 108,
+   "col": 0,
+   "row": 12,
+   "x": 0,
+   "y": 576
+  },
+  "hat_t5_r2": {
+   "index": 109,
+   "col": 1,
+   "row": 12,
+   "x": 48,
+   "y": 576
+  },
+  "hat_t5_r3": {
+   "index": 110,
+   "col": 2,
+   "row": 12,
+   "x": 96,
+   "y": 576
+  },
+  "hat_t5_r4": {
+   "index": 111,
+   "col": 3,
+   "row": 12,
+   "x": 144,
+   "y": 576
+  },
+  "boots_t5_r1": {
+   "index": 112,
+   "col": 4,
+   "row": 12,
+   "x": 192,
+   "y": 576
+  },
+  "boots_t5_r2": {
+   "index": 113,
+   "col": 5,
+   "row": 12,
+   "x": 240,
+   "y": 576
+  },
+  "boots_t5_r3": {
+   "index": 114,
+   "col": 6,
+   "row": 12,
+   "x": 288,
+   "y": 576
+  },
+  "boots_t5_r4": {
+   "index": 115,
+   "col": 7,
+   "row": 12,
+   "x": 336,
+   "y": 576
+  },
+  "ring_t5_r1": {
+   "index": 116,
+   "col": 8,
+   "row": 12,
+   "x": 384,
+   "y": 576
+  },
+  "ring_t5_r2": {
+   "index": 117,
+   "col": 0,
+   "row": 13,
+   "x": 0,
+   "y": 624
+  },
+  "ring_t5_r3": {
+   "index": 118,
+   "col": 1,
+   "row": 13,
+   "x": 48,
+   "y": 624
+  },
+  "ring_t5_r4": {
+   "index": 119,
+   "col": 2,
+   "row": 13,
+   "x": 96,
+   "y": 624
+  },
+  "pill_hoi_khi_t5": {
+   "index": 120,
+   "col": 3,
+   "row": 13,
+   "x": 144,
+   "y": 624
+  },
+  "pill_hoi_linh_t5": {
+   "index": 121,
+   "col": 4,
+   "row": 13,
+   "x": 192,
+   "y": 624
+  },
+  "pill_tu_khi_t5": {
+   "index": 122,
+   "col": 5,
+   "row": 13,
+   "x": 240,
+   "y": 624
+  },
+  "khoang_t5": {
+   "index": 123,
+   "col": 6,
+   "row": 13,
+   "x": 288,
+   "y": 624
+  },
+  "linh_thao_t5": {
+   "index": 124,
+   "col": 7,
+   "row": 13,
+   "x": 336,
+   "y": 624
+  },
+  "weapon_t6_r1": {
+   "index": 125,
+   "col": 8,
+   "row": 13,
+   "x": 384,
+   "y": 624
+  },
+  "weapon_t6_r2": {
+   "index": 126,
+   "col": 0,
+   "row": 14,
+   "x": 0,
+   "y": 672
+  },
+  "weapon_t6_r3": {
+   "index": 127,
+   "col": 1,
+   "row": 14,
+   "x": 48,
+   "y": 672
+  },
+  "weapon_t6_r4": {
+   "index": 128,
+   "col": 2,
+   "row": 14,
+   "x": 96,
+   "y": 672
+  },
+  "armor_t6_r1": {
+   "index": 129,
+   "col": 3,
+   "row": 14,
+   "x": 144,
+   "y": 672
+  },
+  "armor_t6_r2": {
+   "index": 130,
+   "col": 4,
+   "row": 14,
+   "x": 192,
+   "y": 672
+  },
+  "armor_t6_r3": {
+   "index": 131,
+   "col": 5,
+   "row": 14,
+   "x": 240,
+   "y": 672
+  },
+  "armor_t6_r4": {
+   "index": 132,
+   "col": 6,
+   "row": 14,
+   "x": 288,
+   "y": 672
+  },
+  "hat_t6_r1": {
+   "index": 133,
+   "col": 7,
+   "row": 14,
+   "x": 336,
+   "y": 672
+  },
+  "hat_t6_r2": {
+   "index": 134,
+   "col": 8,
+   "row": 14,
+   "x": 384,
+   "y": 672
+  },
+  "hat_t6_r3": {
+   "index": 135,
+   "col": 0,
+   "row": 15,
+   "x": 0,
+   "y": 720
+  },
+  "hat_t6_r4": {
+   "index": 136,
+   "col": 1,
+   "row": 15,
+   "x": 48,
+   "y": 720
+  },
+  "boots_t6_r1": {
+   "index": 137,
+   "col": 2,
+   "row": 15,
+   "x": 96,
+   "y": 720
+  },
+  "boots_t6_r2": {
+   "index": 138,
+   "col": 3,
+   "row": 15,
+   "x": 144,
+   "y": 720
+  },
+  "boots_t6_r3": {
+   "index": 139,
+   "col": 4,
+   "row": 15,
+   "x": 192,
+   "y": 720
+  },
+  "boots_t6_r4": {
+   "index": 140,
+   "col": 5,
+   "row": 15,
+   "x": 240,
+   "y": 720
+  },
+  "ring_t6_r1": {
+   "index": 141,
+   "col": 6,
+   "row": 15,
+   "x": 288,
+   "y": 720
+  },
+  "ring_t6_r2": {
+   "index": 142,
+   "col": 7,
+   "row": 15,
+   "x": 336,
+   "y": 720
+  },
+  "ring_t6_r3": {
+   "index": 143,
+   "col": 8,
+   "row": 15,
+   "x": 384,
+   "y": 720
+  },
+  "ring_t6_r4": {
+   "index": 144,
+   "col": 0,
+   "row": 16,
+   "x": 0,
+   "y": 768
+  },
+  "pill_hoi_khi_t6": {
+   "index": 145,
+   "col": 1,
+   "row": 16,
+   "x": 48,
+   "y": 768
+  },
+  "pill_hoi_linh_t6": {
+   "index": 146,
+   "col": 2,
+   "row": 16,
+   "x": 96,
+   "y": 768
+  },
+  "pill_tu_khi_t6": {
+   "index": 147,
+   "col": 3,
+   "row": 16,
+   "x": 144,
+   "y": 768
+  },
+  "khoang_t6": {
+   "index": 148,
+   "col": 4,
+   "row": 16,
+   "x": 192,
+   "y": 768
+  },
+  "linh_thao_t6": {
+   "index": 149,
+   "col": 5,
+   "row": 16,
+   "x": 240,
+   "y": 768
+  },
+  "weapon_t7_r1": {
+   "index": 150,
+   "col": 6,
+   "row": 16,
+   "x": 288,
+   "y": 768
+  },
+  "weapon_t7_r2": {
+   "index": 151,
+   "col": 7,
+   "row": 16,
+   "x": 336,
+   "y": 768
+  },
+  "weapon_t7_r3": {
+   "index": 152,
+   "col": 8,
+   "row": 16,
+   "x": 384,
+   "y": 768
+  },
+  "weapon_t7_r4": {
+   "index": 153,
+   "col": 0,
+   "row": 17,
+   "x": 0,
+   "y": 816
+  },
+  "armor_t7_r1": {
+   "index": 154,
+   "col": 1,
+   "row": 17,
+   "x": 48,
+   "y": 816
+  },
+  "armor_t7_r2": {
+   "index": 155,
+   "col": 2,
+   "row": 17,
+   "x": 96,
+   "y": 816
+  },
+  "armor_t7_r3": {
+   "index": 156,
+   "col": 3,
+   "row": 17,
+   "x": 144,
+   "y": 816
+  },
+  "armor_t7_r4": {
+   "index": 157,
+   "col": 4,
+   "row": 17,
+   "x": 192,
+   "y": 816
+  },
+  "hat_t7_r1": {
+   "index": 158,
+   "col": 5,
+   "row": 17,
+   "x": 240,
+   "y": 816
+  },
+  "hat_t7_r2": {
+   "index": 159,
+   "col": 6,
+   "row": 17,
+   "x": 288,
+   "y": 816
+  },
+  "hat_t7_r3": {
+   "index": 160,
+   "col": 7,
+   "row": 17,
+   "x": 336,
+   "y": 816
+  },
+  "hat_t7_r4": {
+   "index": 161,
+   "col": 8,
+   "row": 17,
+   "x": 384,
+   "y": 816
+  },
+  "boots_t7_r1": {
+   "index": 162,
+   "col": 0,
+   "row": 18,
+   "x": 0,
+   "y": 864
+  },
+  "boots_t7_r2": {
+   "index": 163,
+   "col": 1,
+   "row": 18,
+   "x": 48,
+   "y": 864
+  },
+  "boots_t7_r3": {
+   "index": 164,
+   "col": 2,
+   "row": 18,
+   "x": 96,
+   "y": 864
+  },
+  "boots_t7_r4": {
+   "index": 165,
+   "col": 3,
+   "row": 18,
+   "x": 144,
+   "y": 864
+  },
+  "ring_t7_r1": {
+   "index": 166,
+   "col": 4,
+   "row": 18,
+   "x": 192,
+   "y": 864
+  },
+  "ring_t7_r2": {
+   "index": 167,
+   "col": 5,
+   "row": 18,
+   "x": 240,
+   "y": 864
+  },
+  "ring_t7_r3": {
+   "index": 168,
+   "col": 6,
+   "row": 18,
+   "x": 288,
+   "y": 864
+  },
+  "ring_t7_r4": {
+   "index": 169,
+   "col": 7,
+   "row": 18,
+   "x": 336,
+   "y": 864
+  },
+  "pill_hoi_khi_t7": {
+   "index": 170,
+   "col": 8,
+   "row": 18,
+   "x": 384,
+   "y": 864
+  },
+  "pill_hoi_linh_t7": {
+   "index": 171,
+   "col": 0,
+   "row": 19,
+   "x": 0,
+   "y": 912
+  },
+  "pill_tu_khi_t7": {
+   "index": 172,
+   "col": 1,
+   "row": 19,
+   "x": 48,
+   "y": 912
+  },
+  "khoang_t7": {
+   "index": 173,
+   "col": 2,
+   "row": 19,
+   "x": 96,
+   "y": 912
+  },
+  "linh_thao_t7": {
+   "index": 174,
+   "col": 3,
+   "row": 19,
+   "x": 144,
+   "y": 912
+  },
+  "weapon_t8_r1": {
+   "index": 175,
+   "col": 4,
+   "row": 19,
+   "x": 192,
+   "y": 912
+  },
+  "weapon_t8_r2": {
+   "index": 176,
+   "col": 5,
+   "row": 19,
+   "x": 240,
+   "y": 912
+  },
+  "weapon_t8_r3": {
+   "index": 177,
+   "col": 6,
+   "row": 19,
+   "x": 288,
+   "y": 912
+  },
+  "weapon_t8_r4": {
+   "index": 178,
+   "col": 7,
+   "row": 19,
+   "x": 336,
+   "y": 912
+  },
+  "armor_t8_r1": {
+   "index": 179,
+   "col": 8,
+   "row": 19,
+   "x": 384,
+   "y": 912
+  },
+  "armor_t8_r2": {
+   "index": 180,
+   "col": 0,
+   "row": 20,
+   "x": 0,
+   "y": 960
+  },
+  "armor_t8_r3": {
+   "index": 181,
+   "col": 1,
+   "row": 20,
+   "x": 48,
+   "y": 960
+  },
+  "armor_t8_r4": {
+   "index": 182,
+   "col": 2,
+   "row": 20,
+   "x": 96,
+   "y": 960
+  },
+  "hat_t8_r1": {
+   "index": 183,
+   "col": 3,
+   "row": 20,
+   "x": 144,
+   "y": 960
+  },
+  "hat_t8_r2": {
+   "index": 184,
+   "col": 4,
+   "row": 20,
+   "x": 192,
+   "y": 960
+  },
+  "hat_t8_r3": {
+   "index": 185,
+   "col": 5,
+   "row": 20,
+   "x": 240,
+   "y": 960
+  },
+  "hat_t8_r4": {
+   "index": 186,
+   "col": 6,
+   "row": 20,
+   "x": 288,
+   "y": 960
+  },
+  "boots_t8_r1": {
+   "index": 187,
+   "col": 7,
+   "row": 20,
+   "x": 336,
+   "y": 960
+  },
+  "boots_t8_r2": {
+   "index": 188,
+   "col": 8,
+   "row": 20,
+   "x": 384,
+   "y": 960
+  },
+  "boots_t8_r3": {
+   "index": 189,
+   "col": 0,
+   "row": 21,
+   "x": 0,
+   "y": 1008
+  },
+  "boots_t8_r4": {
+   "index": 190,
+   "col": 1,
+   "row": 21,
+   "x": 48,
+   "y": 1008
+  },
+  "ring_t8_r1": {
+   "index": 191,
+   "col": 2,
+   "row": 21,
+   "x": 96,
+   "y": 1008
+  },
+  "ring_t8_r2": {
+   "index": 192,
+   "col": 3,
+   "row": 21,
+   "x": 144,
+   "y": 1008
+  },
+  "ring_t8_r3": {
+   "index": 193,
+   "col": 4,
+   "row": 21,
+   "x": 192,
+   "y": 1008
+  },
+  "ring_t8_r4": {
+   "index": 194,
+   "col": 5,
+   "row": 21,
+   "x": 240,
+   "y": 1008
+  },
+  "pill_hoi_khi_t8": {
+   "index": 195,
+   "col": 6,
+   "row": 21,
+   "x": 288,
+   "y": 1008
+  },
+  "pill_hoi_linh_t8": {
+   "index": 196,
+   "col": 7,
+   "row": 21,
+   "x": 336,
+   "y": 1008
+  },
+  "pill_tu_khi_t8": {
+   "index": 197,
+   "col": 8,
+   "row": 21,
+   "x": 384,
+   "y": 1008
+  },
+  "khoang_t8": {
+   "index": 198,
+   "col": 0,
+   "row": 22,
+   "x": 0,
+   "y": 1056
+  },
+  "linh_thao_t8": {
+   "index": 199,
+   "col": 1,
+   "row": 22,
+   "x": 48,
+   "y": 1056
+  },
+  "weapon_t9_r1": {
+   "index": 200,
+   "col": 2,
+   "row": 22,
+   "x": 96,
+   "y": 1056
+  },
+  "weapon_t9_r2": {
+   "index": 201,
+   "col": 3,
+   "row": 22,
+   "x": 144,
+   "y": 1056
+  },
+  "weapon_t9_r3": {
+   "index": 202,
+   "col": 4,
+   "row": 22,
+   "x": 192,
+   "y": 1056
+  },
+  "weapon_t9_r4": {
+   "index": 203,
+   "col": 5,
+   "row": 22,
+   "x": 240,
+   "y": 1056
+  },
+  "armor_t9_r1": {
+   "index": 204,
+   "col": 6,
+   "row": 22,
+   "x": 288,
+   "y": 1056
+  },
+  "armor_t9_r2": {
+   "index": 205,
+   "col": 7,
+   "row": 22,
+   "x": 336,
+   "y": 1056
+  },
+  "armor_t9_r3": {
+   "index": 206,
+   "col": 8,
+   "row": 22,
+   "x": 384,
+   "y": 1056
+  },
+  "armor_t9_r4": {
+   "index": 207,
+   "col": 0,
+   "row": 23,
+   "x": 0,
+   "y": 1104
+  },
+  "hat_t9_r1": {
+   "index": 208,
+   "col": 1,
+   "row": 23,
+   "x": 48,
+   "y": 1104
+  },
+  "hat_t9_r2": {
+   "index": 209,
+   "col": 2,
+   "row": 23,
+   "x": 96,
+   "y": 1104
+  },
+  "hat_t9_r3": {
+   "index": 210,
+   "col": 3,
+   "row": 23,
+   "x": 144,
+   "y": 1104
+  },
+  "hat_t9_r4": {
+   "index": 211,
+   "col": 4,
+   "row": 23,
+   "x": 192,
+   "y": 1104
+  },
+  "boots_t9_r1": {
+   "index": 212,
+   "col": 5,
+   "row": 23,
+   "x": 240,
+   "y": 1104
+  },
+  "boots_t9_r2": {
+   "index": 213,
+   "col": 6,
+   "row": 23,
+   "x": 288,
+   "y": 1104
+  },
+  "boots_t9_r3": {
+   "index": 214,
+   "col": 7,
+   "row": 23,
+   "x": 336,
+   "y": 1104
+  },
+  "boots_t9_r4": {
+   "index": 215,
+   "col": 8,
+   "row": 23,
+   "x": 384,
+   "y": 1104
+  },
+  "ring_t9_r1": {
+   "index": 216,
+   "col": 0,
+   "row": 24,
+   "x": 0,
+   "y": 1152
+  },
+  "ring_t9_r2": {
+   "index": 217,
+   "col": 1,
+   "row": 24,
+   "x": 48,
+   "y": 1152
+  },
+  "ring_t9_r3": {
+   "index": 218,
+   "col": 2,
+   "row": 24,
+   "x": 96,
+   "y": 1152
+  },
+  "ring_t9_r4": {
+   "index": 219,
+   "col": 3,
+   "row": 24,
+   "x": 144,
+   "y": 1152
+  },
+  "pill_hoi_khi_t9": {
+   "index": 220,
+   "col": 4,
+   "row": 24,
+   "x": 192,
+   "y": 1152
+  },
+  "pill_hoi_linh_t9": {
+   "index": 221,
+   "col": 5,
+   "row": 24,
+   "x": 240,
+   "y": 1152
+  },
+  "pill_tu_khi_t9": {
+   "index": 222,
+   "col": 6,
+   "row": 24,
+   "x": 288,
+   "y": 1152
+  },
+  "khoang_t9": {
+   "index": 223,
+   "col": 7,
+   "row": 24,
+   "x": 336,
+   "y": 1152
+  },
+  "linh_thao_t9": {
+   "index": 224,
+   "col": 8,
+   "row": 24,
+   "x": 384,
+   "y": 1152
+  },
+  "currency_ngan_luong": {
+   "index": 225,
+   "col": 0,
+   "row": 25,
+   "x": 0,
+   "y": 1200
+  },
+  "currency_linh_thach": {
+   "index": 226,
+   "col": 1,
+   "row": 25,
+   "x": 48,
+   "y": 1200
+  }
+ }
+}

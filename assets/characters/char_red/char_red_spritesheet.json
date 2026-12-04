@@ -1,0 +1,61 @@
+{
+ "id": "char_red",
+ "cell_w": 96,
+ "cell_h": 96,
+ "anchor_x": 36,
+ "baseline_y": 93,
+ "anims": {
+  "walk_down": {
+   "row": 0,
+   "frames": 8
+  },
+  "walk_up": {
+   "row": 1,
+   "frames": 9
+  },
+  "walk_left": {
+   "row": 2,
+   "frames": 9
+  },
+  "walk_right": {
+   "row": 3,
+   "frames": 9
+  },
+  "attack1": {
+   "row": 4,
+   "frames": 9
+  },
+  "attack2": {
+   "row": 5,
+   "frames": 7
+  },
+  "meditation": {
+   "row": 6,
+   "frames": 8
+  },
+  "idle": {
+   "row": 7,
+   "frames": 8
+  },
+  "hurt": {
+   "row": 8,
+   "frames": 3
+  },
+  "death": {
+   "row": 9,
+   "frames": 5
+  },
+  "revive": {
+   "row": 10,
+   "frames": 4
+  },
+  "running": {
+   "row": 11,
+   "frames": 6
+  },
+  "flying_sword": {
+   "row": 12,
+   "frames": 6
+  }
+ }
+}

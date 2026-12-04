@@ -1,0 +1,636 @@
+{
+ "note": "Anh da xoa nen xanh, giu nguyen kich thuoc goc (do phan giai cao): scale xuong khi ve. slice_estimate_px chi la gia tri uoc luong cho 9-slice, can chinh neu vien bi meo. Mot so khung co chu tieng Anh in san (Bag, Equipment, Shop, Confirm...).",
+ "items": {
+  "app_icon_180": {
+   "file": "ui/icon/app_icon_180.png",
+   "w": 180,
+   "h": 180,
+   "group": "icon",
+   "kind": "app_icon"
+  },
+  "app_icon_192": {
+   "file": "ui/icon/app_icon_192.png",
+   "w": 192,
+   "h": 192,
+   "group": "icon",
+   "kind": "app_icon"
+  },
+  "app_icon_512": {
+   "file": "ui/icon/app_icon_512.png",
+   "w": 512,
+   "h": 512,
+   "group": "icon",
+   "kind": "app_icon"
+  },
+  "bar_long_frame": {
+   "file": "ui/widgets/bar_long_frame.png",
+   "w": 1211,
+   "h": 144,
+   "group": "widgets",
+   "kind": "bar_frame_stretch_horizontal"
+  },
+  "bg_character_select": {
+   "file": "ui/bg/bg_character_select.webp",
+   "w": 1920,
+   "h": 1071,
+   "group": "bg",
+   "kind": "background"
+  },
+  "bg_loading": {
+   "file": "ui/bg/bg_loading.webp",
+   "w": 1920,
+   "h": 1071,
+   "group": "bg",
+   "kind": "background"
+  },
+  "btn_cancel_check": {
+   "file": "ui/windows/btn_cancel_check.png",
+   "w": 432,
+   "h": 93,
+   "group": "windows",
+   "kind": "button_fixed"
+  },
+  "btn_cancel_x": {
+   "file": "ui/windows/btn_cancel_x.png",
+   "w": 432,
+   "h": 187,
+   "group": "windows",
+   "kind": "button_fixed"
+  },
+  "btn_close_jade": {
+   "file": "ui/panels/btn_close_jade.png",
+   "w": 216,
+   "h": 213,
+   "group": "panels",
+   "kind": "button_fixed"
+  },
+  "btn_confirm": {
+   "file": "ui/windows/btn_confirm.png",
+   "w": 432,
+   "h": 94,
+   "group": "windows",
+   "kind": "button_fixed"
+  },
+  "btn_flat_blue": {
+   "file": "ui/widgets/btn_flat_blue.png",
+   "w": 337,
+   "h": 127,
+   "group": "widgets",
+   "kind": "button_fixed"
+  },
+  "btn_flat_gray": {
+   "file": "ui/widgets/btn_flat_gray.png",
+   "w": 338,
+   "h": 127,
+   "group": "widgets",
+   "kind": "button_fixed"
+  },
+  "btn_flat_red": {
+   "file": "ui/widgets/btn_flat_red.png",
+   "w": 338,
+   "h": 127,
+   "group": "widgets",
+   "kind": "button_fixed"
+  },
+  "btn_ornate_blue": {
+   "file": "ui/widgets/btn_ornate_blue.png",
+   "w": 362,
+   "h": 129,
+   "group": "widgets",
+   "kind": "button_fixed"
+  },
+  "btn_ornate_gray": {
+   "file": "ui/widgets/btn_ornate_gray.png",
+   "w": 364,
+   "h": 129,
+   "group": "widgets",
+   "kind": "button_fixed"
+  },
+  "btn_ornate_red": {
+   "file": "ui/widgets/btn_ornate_red.png",
+   "w": 362,
+   "h": 129,
+   "group": "widgets",
+   "kind": "button_fixed"
+  },
+  "dot_red": {
+   "file": "ui/widgets/dot_red.png",
+   "w": 97,
+   "h": 97,
+   "group": "widgets",
+   "kind": "button_fixed"
+  },
+  "hud_bar_exp_full": {
+   "file": "ui/hud/hud_bar_exp_full.png",
+   "w": 635,
+   "h": 95,
+   "group": "hud",
+   "kind": "bar_frame_stretch_horizontal"
+  },
+  "hud_bar_hp_full": {
+   "file": "ui/hud/hud_bar_hp_full.png",
+   "w": 644,
+   "h": 123,
+   "group": "hud",
+   "kind": "bar_frame_stretch_horizontal"
+  },
+  "hud_bar_mana_full": {
+   "file": "ui/hud/hud_bar_mana_full.png",
+   "w": 636,
+   "h": 103,
+   "group": "hud",
+   "kind": "bar_frame_stretch_horizontal"
+  },
+  "hud_btn_attack": {
+   "file": "ui/hud/hud_btn_attack.png",
+   "w": 348,
+   "h": 350,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_btn_bag": {
+   "file": "ui/hud/hud_btn_bag.png",
+   "w": 179,
+   "h": 179,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_btn_menu": {
+   "file": "ui/hud/hud_btn_menu.png",
+   "w": 178,
+   "h": 177,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_btn_skill_cloud": {
+   "file": "ui/hud/hud_btn_skill_cloud.png",
+   "w": 172,
+   "h": 177,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_btn_skill_fist": {
+   "file": "ui/hud/hud_btn_skill_fist.png",
+   "w": 172,
+   "h": 177,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_btn_skill_scroll": {
+   "file": "ui/hud/hud_btn_skill_scroll.png",
+   "w": 174,
+   "h": 177,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_btn_skill_swords": {
+   "file": "ui/hud/hud_btn_skill_swords.png",
+   "w": 173,
+   "h": 177,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_chatbox": {
+   "file": "ui/hud/hud_chatbox.png",
+   "w": 1045,
+   "h": 588,
+   "group": "hud",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 94
+  },
+  "hud_joystick": {
+   "file": "ui/hud/hud_joystick.png",
+   "w": 440,
+   "h": 441,
+   "group": "hud",
+   "kind": "button_fixed"
+  },
+  "hud_minimap_octagon": {
+   "file": "ui/hud/hud_minimap_octagon.png",
+   "w": 479,
+   "h": 464,
+   "group": "hud",
+   "kind": "fixed"
+  },
+  "hud_portrait_frame": {
+   "file": "ui/hud/hud_portrait_frame.png",
+   "w": 418,
+   "h": 428,
+   "group": "hud",
+   "kind": "fixed"
+  },
+  "panel_equipment_cross": {
+   "file": "ui/panels/panel_equipment_cross.png",
+   "w": 501,
+   "h": 548,
+   "group": "panels",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 80
+  },
+  "panel_inventory_5x5": {
+   "file": "ui/panels/panel_inventory_5x5.png",
+   "w": 585,
+   "h": 582,
+   "group": "panels",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 93
+  },
+  "panel_list_rows": {
+   "file": "ui/panels/panel_list_rows.png",
+   "w": 535,
+   "h": 646,
+   "group": "panels",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 86
+  },
+  "panel_list_scroll": {
+   "file": "ui/panels/panel_list_scroll.png",
+   "w": 584,
+   "h": 673,
+   "group": "panels",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 93
+  },
+  "panel_pagoda_plain": {
+   "file": "ui/widgets/panel_pagoda_plain.png",
+   "w": 624,
+   "h": 451,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 72
+  },
+  "panel_title_common": {
+   "file": "ui/widgets/panel_title_common.png",
+   "w": 365,
+   "h": 246,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 39
+  },
+  "panel_title_epic": {
+   "file": "ui/widgets/panel_title_epic.png",
+   "w": 407,
+   "h": 275,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 44
+  },
+  "panel_title_rare": {
+   "file": "ui/widgets/panel_title_rare.png",
+   "w": 365,
+   "h": 248,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 40
+  },
+  "panel_title_uncommon": {
+   "file": "ui/widgets/panel_title_uncommon.png",
+   "w": 365,
+   "h": 246,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 39
+  },
+  "panel_window_medium": {
+   "file": "ui/panels/panel_window_medium.png",
+   "w": 611,
+   "h": 465,
+   "group": "panels",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 74
+  },
+  "panel_window_pagoda": {
+   "file": "ui/panels/panel_window_pagoda.png",
+   "w": 1211,
+   "h": 725,
+   "group": "panels",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 116
+  },
+  "part_btn_attack_a": {
+   "file": "ui/hud_parts/part_btn_attack_a.png",
+   "w": 339,
+   "h": 338,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_btn_attack_b": {
+   "file": "ui/hud_parts/part_btn_attack_b.png",
+   "w": 338,
+   "h": 338,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_btn_bag": {
+   "file": "ui/hud_parts/part_btn_bag.png",
+   "w": 179,
+   "h": 177,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_btn_quest": {
+   "file": "ui/hud_parts/part_btn_quest.png",
+   "w": 180,
+   "h": 177,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_btn_skill_blank": {
+   "file": "ui/hud_parts/part_btn_skill_blank.png",
+   "w": 237,
+   "h": 238,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_btn_skill_disabled": {
+   "file": "ui/hud_parts/part_btn_skill_disabled.png",
+   "w": 239,
+   "h": 238,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_btn_skill_pressed": {
+   "file": "ui/hud_parts/part_btn_skill_pressed.png",
+   "w": 239,
+   "h": 238,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_chatbox": {
+   "file": "ui/hud_parts/part_chatbox.png",
+   "w": 1057,
+   "h": 413,
+   "group": "hud_parts",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 66
+  },
+  "part_fill_exp_yellow": {
+   "file": "ui/hud_parts/part_fill_exp_yellow.png",
+   "w": 422,
+   "h": 54,
+   "group": "hud_parts",
+   "kind": "fill_stretch_horizontal"
+  },
+  "part_fill_hp_red": {
+   "file": "ui/hud_parts/part_fill_hp_red.png",
+   "w": 642,
+   "h": 74,
+   "group": "hud_parts",
+   "kind": "fill_stretch_horizontal"
+  },
+  "part_fill_mana_blue": {
+   "file": "ui/hud_parts/part_fill_mana_blue.png",
+   "w": 534,
+   "h": 74,
+   "group": "hud_parts",
+   "kind": "fill_stretch_horizontal"
+  },
+  "part_frame_exp": {
+   "file": "ui/hud_parts/part_frame_exp.png",
+   "w": 532,
+   "h": 94,
+   "group": "hud_parts",
+   "kind": "bar_frame_stretch_horizontal"
+  },
+  "part_frame_mana": {
+   "file": "ui/hud_parts/part_frame_mana.png",
+   "w": 694,
+   "h": 137,
+   "group": "hud_parts",
+   "kind": "bar_frame_stretch_horizontal"
+  },
+  "part_joystick_base": {
+   "file": "ui/hud_parts/part_joystick_base.png",
+   "w": 413,
+   "h": 414,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_joystick_knob": {
+   "file": "ui/hud_parts/part_joystick_knob.png",
+   "w": 156,
+   "h": 157,
+   "group": "hud_parts",
+   "kind": "button_fixed"
+  },
+  "part_minimap_bagua": {
+   "file": "ui/hud_parts/part_minimap_bagua.png",
+   "w": 526,
+   "h": 437,
+   "group": "hud_parts",
+   "kind": "fixed"
+  },
+  "part_portrait_hp_frame": {
+   "file": "ui/hud_parts/part_portrait_hp_frame.png",
+   "w": 1172,
+   "h": 396,
+   "group": "hud_parts",
+   "kind": "fixed"
+  },
+  "part_portrait_small_frame": {
+   "file": "ui/hud_parts/part_portrait_small_frame.png",
+   "w": 556,
+   "h": 227,
+   "group": "hud_parts",
+   "kind": "fixed"
+  },
+  "plaque_blue_1": {
+   "file": "ui/widgets/plaque_blue_1.png",
+   "w": 275,
+   "h": 120,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 19
+  },
+  "plaque_blue_2": {
+   "file": "ui/widgets/plaque_blue_2.png",
+   "w": 274,
+   "h": 121,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 19
+  },
+  "plaque_blue_3": {
+   "file": "ui/widgets/plaque_blue_3.png",
+   "w": 274,
+   "h": 121,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 19
+  },
+  "plaque_blue_4": {
+   "file": "ui/widgets/plaque_blue_4.png",
+   "w": 276,
+   "h": 122,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 20
+  },
+  "plaque_brown_1": {
+   "file": "ui/widgets/plaque_brown_1.png",
+   "w": 275,
+   "h": 121,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 19
+  },
+  "plaque_brown_2": {
+   "file": "ui/widgets/plaque_brown_2.png",
+   "w": 275,
+   "h": 121,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 19
+  },
+  "plaque_brown_3": {
+   "file": "ui/widgets/plaque_brown_3.png",
+   "w": 274,
+   "h": 121,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 19
+  },
+  "plaque_brown_4": {
+   "file": "ui/widgets/plaque_brown_4.png",
+   "w": 276,
+   "h": 121,
+   "group": "widgets",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 19
+  },
+  "slot_square_common": {
+   "file": "ui/widgets/slot_square_common.png",
+   "w": 250,
+   "h": 249,
+   "group": "widgets",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 40
+  },
+  "slot_square_epic": {
+   "file": "ui/widgets/slot_square_epic.png",
+   "w": 294,
+   "h": 292,
+   "group": "widgets",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 47
+  },
+  "slot_square_rare": {
+   "file": "ui/widgets/slot_square_rare.png",
+   "w": 249,
+   "h": 250,
+   "group": "widgets",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 40
+  },
+  "slot_square_uncommon": {
+   "file": "ui/widgets/slot_square_uncommon.png",
+   "w": 249,
+   "h": 249,
+   "group": "widgets",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 40
+  },
+  "win_btn_close_round": {
+   "file": "ui/windows/win_btn_close_round.png",
+   "w": 136,
+   "h": 136,
+   "group": "windows",
+   "kind": "button_fixed"
+  },
+  "win_equip_grid": {
+   "file": "ui/windows/win_equip_grid.png",
+   "w": 894,
+   "h": 585,
+   "group": "windows",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 94
+  },
+  "win_equip_slots": {
+   "file": "ui/windows/win_equip_slots.png",
+   "w": 636,
+   "h": 480,
+   "group": "windows",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 77
+  },
+  "win_frame_large": {
+   "file": "ui/windows/win_frame_large.png",
+   "w": 923,
+   "h": 933,
+   "group": "windows",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 148
+  },
+  "win_inventory_grid": {
+   "file": "ui/windows/win_inventory_grid.png",
+   "w": 519,
+   "h": 919,
+   "group": "windows",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 83
+  },
+  "win_quickslots": {
+   "file": "ui/windows/win_quickslots.png",
+   "w": 469,
+   "h": 143,
+   "group": "windows",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 23
+  },
+  "win_scrollbar": {
+   "file": "ui/windows/win_scrollbar.png",
+   "w": 91,
+   "h": 689,
+   "group": "windows",
+   "kind": "scrollbar_vertical_stretch"
+  },
+  "win_shop_grid": {
+   "file": "ui/windows/win_shop_grid.png",
+   "w": 672,
+   "h": 432,
+   "group": "windows",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 69
+  },
+  "win_slot_blue": {
+   "file": "ui/windows/win_slot_blue.png",
+   "w": 440,
+   "h": 194,
+   "group": "windows",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 31
+  },
+  "win_slot_green": {
+   "file": "ui/windows/win_slot_green.png",
+   "w": 441,
+   "h": 194,
+   "group": "windows",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 31
+  },
+  "win_slot_purple": {
+   "file": "ui/windows/win_slot_purple.png",
+   "w": 442,
+   "h": 194,
+   "group": "windows",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 31
+  },
+  "win_slot_white": {
+   "file": "ui/windows/win_slot_white.png",
+   "w": 439,
+   "h": 193,
+   "group": "windows",
+   "kind": "slot_frame_nine_slice",
+   "slice_estimate_px": 31
+  },
+  "win_tabs": {
+   "file": "ui/windows/win_tabs.png",
+   "w": 819,
+   "h": 110,
+   "group": "windows",
+   "kind": "frame_nine_slice",
+   "slice_estimate_px": 18
+  }
+ }
+}

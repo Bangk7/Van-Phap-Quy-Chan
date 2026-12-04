@@ -1,0 +1,2116 @@
+{
+  "characters": {
+    "char_white": {
+      "id": "char_white",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_blue": {
+      "id": "char_blue",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_yellow": {
+      "id": "char_yellow",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_cyan": {
+      "id": "char_cyan",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_brown": {
+      "id": "char_brown",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_red": {
+      "id": "char_red",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_purple": {
+      "id": "char_purple",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_black": {
+      "id": "char_black",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_silver": {
+      "id": "char_silver",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 5
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 6
+        }
+      }
+    },
+    "char_female": {
+      "id": "char_female",
+      "cell_w": 96,
+      "cell_h": 96,
+      "anchor_x": 36,
+      "baseline_y": 93,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 9
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 9
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 9
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 9
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 7
+        },
+        "meditation": {
+          "row": 6,
+          "frames": 8
+        },
+        "idle": {
+          "row": 7,
+          "frames": 8
+        },
+        "hurt": {
+          "row": 8,
+          "frames": 3
+        },
+        "death": {
+          "row": 9,
+          "frames": 6
+        },
+        "revive": {
+          "row": 10,
+          "frames": 4
+        },
+        "running": {
+          "row": 11,
+          "frames": 6
+        },
+        "flying_sword": {
+          "row": 12,
+          "frames": 5
+        }
+      }
+    }
+  },
+  "monsters": {
+    "mob_tho_linh": {
+      "id": "mob_tho_linh",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_soi_rung": {
+      "id": "mob_soi_rung",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 34,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_heo_rung": {
+      "id": "mob_heo_rung",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_ho_vuong": {
+      "id": "boss_ho_vuong",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 6
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_coc_doc": {
+      "id": "mob_coc_doc",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_ran_dam_lay": {
+      "id": "mob_ran_dam_lay",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_ca_sau_bun": {
+      "id": "mob_ca_sau_bun",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 7
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_thiem_thu_vuong": {
+      "id": "boss_thiem_thu_vuong",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 8
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_bo_cap_cat": {
+      "id": "mob_bo_cap_cat",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_ken_ken": {
+      "id": "mob_ken_ken",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_xac_uop": {
+      "id": "mob_xac_uop",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_sa_long_vuong": {
+      "id": "boss_sa_long_vuong",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 6
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_doi_quy": {
+      "id": "mob_doi_quy",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_nhen_hang": {
+      "id": "mob_nhen_hang",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_cuong_thi": {
+      "id": "mob_cuong_thi",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_huyet_doi_vuong": {
+      "id": "boss_huyet_doi_vuong",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 7
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_bao_tuyet": {
+      "id": "mob_bao_tuyet",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_nguoi_tuyet": {
+      "id": "mob_nguoi_tuyet",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_bang_ho_ly": {
+      "id": "mob_bang_ho_ly",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_han_bang_long": {
+      "id": "boss_han_bang_long",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 6
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_hoa_than_lan": {
+      "id": "mob_hoa_than_lan",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_nham_thach": {
+      "id": "mob_nham_thach",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_hoa_ho": {
+      "id": "mob_hoa_ho",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_hoa_lan_thu": {
+      "id": "boss_hoa_lan_thu",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 6
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_tien_hac": {
+      "id": "mob_tien_hac",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_van_xa": {
+      "id": "mob_van_xa",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_thanh_dieu": {
+      "id": "mob_thanh_dieu",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_thien_bang": {
+      "id": "boss_thien_bang",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 6
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_ma_binh": {
+      "id": "mob_ma_binh",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_ta_linh": {
+      "id": "mob_ta_linh",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_huyet_ma": {
+      "id": "mob_huyet_ma",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_ma_ton": {
+      "id": "boss_ma_ton",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 6
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    },
+    "mob_loi_thu": {
+      "id": "mob_loi_thu",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_loi_dieu": {
+      "id": "mob_loi_dieu",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "mob_kiep_anh": {
+      "id": "mob_kiep_anh",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 30,
+      "baseline_y": 61,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 5
+        },
+        "death": {
+          "row": 3,
+          "frames": 5
+        }
+      }
+    },
+    "boss_loi_kiep_long": {
+      "id": "boss_loi_kiep_long",
+      "cell_w": 192,
+      "cell_h": 192,
+      "anchor_x": 96,
+      "baseline_y": 189,
+      "facing": "left",
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6
+        },
+        "attack": {
+          "row": 2,
+          "frames": 6
+        },
+        "skill": {
+          "row": 3,
+          "frames": 7
+        },
+        "death": {
+          "row": 4,
+          "frames": 6
+        }
+      }
+    }
+  },
+  "effects": {
+    "fx_kiem_khi": {
+      "id": "fx_kiem_khi",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "kiem khi hinh luoi liem xanh tim"
+    },
+    "fx_phi_kiem_xoay": {
+      "id": "fx_phi_kiem_xoay",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "kiem xoay trong khi luong"
+    },
+    "fx_chuong_an": {
+      "id": "fx_chuong_an",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "chuong an ban tay tim xanh"
+    },
+    "fx_kiem_quang": {
+      "id": "fx_kiem_quang",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "kiem quang / mui ten sao bang"
+    },
+    "fx_thien_dinh": {
+      "id": "fx_thien_dinh",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "toa thien hao quang vang"
+    },
+    "fx_phi_kiem_lao": {
+      "id": "fx_phi_kiem_lao",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "phi kiem lao toi"
+    },
+    "fx_doc_khi": {
+      "id": "fx_doc_khi",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 7,
+      "note": "doc khi xanh lac"
+    },
+    "fx_hoa_bao": {
+      "id": "fx_hoa_bao",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 7,
+      "note": "no lua"
+    },
+    "fx_bang_tien": {
+      "id": "fx_bang_tien",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "bang tien / mang bang kem suong"
+    },
+    "fx_hac_cau": {
+      "id": "fx_hac_cau",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "hac cau tim dam"
+    },
+    "fx_phong_nhan": {
+      "id": "fx_phong_nhan",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "phong nhan luoi gio xanh"
+    },
+    "fx_loi_cat": {
+      "id": "fx_loi_cat",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "set danh kem co loc cat"
+    },
+    "fx_huyet_nhan": {
+      "id": "fx_huyet_nhan",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "huyet nhan luoi liem do"
+    },
+    "fx_hoa_dao_roi": {
+      "id": "fx_hoa_dao_roi",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "canh hoa dao roi (moi truong)"
+    },
+    "fx_tuyet_roi": {
+      "id": "fx_tuyet_roi",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "tuyet roi (moi truong)"
+    },
+    "fx_cat_bay": {
+      "id": "fx_cat_bay",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "cat bui bay (moi truong)"
+    },
+    "fx_lua_chay": {
+      "id": "fx_lua_chay",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "lua chay nho (moi truong)"
+    },
+    "fx_mua": {
+      "id": "fx_mua",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "mua (moi truong)"
+    },
+    "fx_suong_mu": {
+      "id": "fx_suong_mu",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "suong mu / may (moi truong)"
+    },
+    "fx_set_danh": {
+      "id": "fx_set_danh",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "set danh xanh (moi truong)"
+    },
+    "fx_dom_dom": {
+      "id": "fx_dom_dom",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "dom dom / linh quang (moi truong)"
+    },
+    "fx_tru_sang": {
+      "id": "fx_tru_sang",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 4,
+      "note": "tru sang xoan oc vang xanh"
+    },
+    "fx_hoa_phun": {
+      "id": "fx_hoa_phun",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "lua phun xanh vang: R1[5-8] noi tiep R2[1-4]"
+    },
+    "fx_loi_sam": {
+      "id": "fx_loi_sam",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 4,
+      "note": "set xanh tren troi danh xuong"
+    },
+    "fx_hoi_phuc": {
+      "id": "fx_hoi_phuc",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "hoi phuc: sao xanh lac"
+    },
+    "fx_phap_tran": {
+      "id": "fx_phap_tran",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "phap tran vang xanh lon dan"
+    },
+    "fx_va_cham": {
+      "id": "fx_va_cham",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 4,
+      "note": "no va cham + manh vun"
+    },
+    "fx_khoi_bui_a": {
+      "id": "fx_khoi_bui_a",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 4,
+      "note": "khoi bui dam (hang 6 trai)"
+    },
+    "fx_khoi_bui_b": {
+      "id": "fx_khoi_bui_b",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 4,
+      "note": "khoi bui det (hang 5 phai)"
+    },
+    "fx_tran_xoay": {
+      "id": "fx_tran_xoay",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 4,
+      "note": "tran phap xoay xanh tim"
+    },
+    "fx_vong_xoan": {
+      "id": "fx_vong_xoan",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 4,
+      "note": "vong xoan oc vang"
+    },
+    "fx_lap_lanh": {
+      "id": "fx_lap_lanh",
+      "cell_w": 128,
+      "cell_h": 128,
+      "frames": 8,
+      "note": "lap lanh: trang, xanh la, xanh duong, tim (moi mau 2 frame)"
+    }
+  },
+  "npcs": {
+    "npc_chu_tiem": {
+      "id": "npc_chu_tiem",
+      "name": "Chủ Tiệm",
+      "type": "npc",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "talking": {
+          "row": 1,
+          "frames": 4
+        }
+      }
+    },
+    "npc_tho_ren": {
+      "id": "npc_tho_ren",
+      "name": "Thợ Rèn",
+      "type": "npc",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "talking": {
+          "row": 1,
+          "frames": 4
+        }
+      }
+    },
+    "npc_thay_thuoc": {
+      "id": "npc_thay_thuoc",
+      "name": "Thầy Thuốc",
+      "type": "npc",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "talking": {
+          "row": 1,
+          "frames": 4
+        }
+      }
+    },
+    "npc_dich_chuyen": {
+      "id": "npc_dich_chuyen",
+      "name": "Người Dịch Chuyển",
+      "type": "npc",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "talking": {
+          "row": 1,
+          "frames": 4
+        }
+      }
+    },
+    "npc_thuong_nhan": {
+      "id": "npc_thuong_nhan",
+      "name": "Thương Nhân",
+      "type": "npc",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "talking": {
+          "row": 1,
+          "frames": 4
+        }
+      }
+    },
+    "npc_truong_thon": {
+      "id": "npc_truong_thon",
+      "name": "Trưởng Thôn",
+      "type": "npc",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4
+        },
+        "talking": {
+          "row": 1,
+          "frames": 4
+        }
+      }
+    },
+    "npc_linh_gac": {
+      "id": "npc_linh_gac",
+      "name": "Lính Gác Cổng",
+      "type": "villager",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 3
+        },
+        "walk_down": {
+          "row": 1,
+          "frames": 3
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 3
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 3
+        },
+        "walk_up": {
+          "row": 4,
+          "frames": 3
+        }
+      }
+    },
+    "npc_dua_tre": {
+      "id": "npc_dua_tre",
+      "name": "Đứa Trẻ",
+      "type": "villager",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 3
+        },
+        "walk_down": {
+          "row": 1,
+          "frames": 3
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 3
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 3
+        },
+        "walk_up": {
+          "row": 4,
+          "frames": 3
+        }
+      }
+    },
+    "npc_nong_dan": {
+      "id": "npc_nong_dan",
+      "name": "Nông Dân",
+      "type": "villager",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 3
+        },
+        "walk_down": {
+          "row": 1,
+          "frames": 3
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 3
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 3
+        },
+        "walk_up": {
+          "row": 4,
+          "frames": 3
+        }
+      }
+    },
+    "npc_ngu_dan": {
+      "id": "npc_ngu_dan",
+      "name": "Ngư Dân",
+      "type": "villager",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 3
+        },
+        "walk_down": {
+          "row": 1,
+          "frames": 3
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 3
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 3
+        },
+        "walk_up": {
+          "row": 4,
+          "frames": 3
+        }
+      }
+    },
+    "npc_thu_sinh": {
+      "id": "npc_thu_sinh",
+      "name": "Thư Sinh",
+      "type": "villager",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 3
+        },
+        "walk_down": {
+          "row": 1,
+          "frames": 3
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 3
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 3
+        },
+        "walk_up": {
+          "row": 4,
+          "frames": 3
+        }
+      }
+    },
+    "npc_ba_lao": {
+      "id": "npc_ba_lao",
+      "name": "Bà Lão",
+      "type": "villager",
+      "cell_w": 64,
+      "cell_h": 64,
+      "anchor_x": 32,
+      "baseline_y": 61,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 3
+        },
+        "walk_down": {
+          "row": 1,
+          "frames": 3
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 3
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 3
+        },
+        "walk_up": {
+          "row": 4,
+          "frames": 3
+        }
+      }
+    }
+  }
+}

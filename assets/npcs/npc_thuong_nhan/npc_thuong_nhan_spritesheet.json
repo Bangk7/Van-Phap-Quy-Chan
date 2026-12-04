@@ -1,0 +1,19 @@
+{
+  "id": "npc_thuong_nhan",
+  "name": "Thương Nhân",
+  "type": "npc",
+  "cell_w": 64,
+  "cell_h": 64,
+  "anchor_x": 32,
+  "baseline_y": 61,
+  "anims": {
+    "idle": {
+      "row": 0,
+      "frames": 4
+    },
+    "talking": {
+      "row": 1,
+      "frames": 4
+    }
+  }
+}

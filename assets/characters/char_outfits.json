@@ -1,0 +1,15 @@
+{
+ "note": "Goi y ghep theo TuTien.docx; chinh lai neu can",
+ "male_by_realm_id": {
+  "char_white": 1,
+  "char_blue": 2,
+  "char_yellow": 3,
+  "char_cyan": 4,
+  "char_brown": 5,
+  "char_red": 6,
+  "char_purple": 7,
+  "char_black": 8,
+  "char_silver": 9
+ },
+ "female": "char_female"
+}
